@@ -2,7 +2,7 @@
 
 **Kina** · `delete-cloud` · [blog](https://blog.kinaz.me)
 
-Backend engineer, currently taking a break. Learning AI infrastructure and contributing to open source, alongside small side projects built out of personal interest.
+Backend engineer, currently on a gap. Learning AI infrastructure and contributing to open source, alongside small side projects built out of personal interest.
 
 </div>
 
