@@ -9,7 +9,7 @@ Backend engineer, currently on a gap. Learning AI infrastructure and contributin
 ## What I'm working on
 
 - [**next-prompt**](https://github.com/delete-cloud/next-prompt) — predicts the next prompt for your coding agent and inserts it in the composer on Tab. Never auto-sends.
-- [**Tamigo**](https://github.com/delete-cloud/tamio-mygo) — cross-platform native SSH workspace in Go, with live server monitoring, SFTP, encrypted OpenDAL sync, and a built-in MCP server.
+- [**Tamigo**](https://github.com/delete-cloud/tamigo) — cross-platform native SSH workspace in Go, with live server monitoring, SFTP, encrypted OpenDAL sync, and a built-in MCP server.
 
 On the open-source side, I mostly contribute around [llm-d](https://github.com/llm-d) and the coding-agent tools I use every day.
 
